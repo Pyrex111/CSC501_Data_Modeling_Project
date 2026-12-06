@@ -9,16 +9,16 @@
 | --- | --- |
 | `6_5MT_Taimoor_Shahmeer_Mason_draft.pptx` | Editable one-page poster slide |
 | `6_5MT_Taimoor_Shahmeer_Mason_draft.pdf` | Compiled single-page PDF export |
-| `demo_recording.mp4` | Recorded demo walkthrough (1:46), packaged for local playback |
 | `demo_qr.png` | QR code placed in the slide's reserved slot; encodes the public demo link |
 | `README.md` | This file |
+
+The demo recording is hosted on OneDrive and reached through the poster link/QR; the MP4 is not bundled in this package to keep the repository push small.
 
 ## Demo links
 
 - **Watch demo · 1:46** (bottom-right of the poster): public OneDrive recording link, clickable in both the `.pptx` and the exported PDF.
 - **QR code** (next to the label): encodes the same OneDrive link; scan it from the exported PDF.
 - **Repository link** (top-right): kept separate from the demo link.
-- `demo_recording.mp4` is included in the package so the demo can also be played locally during the presentation.
 
 ## Verification checklist
 
